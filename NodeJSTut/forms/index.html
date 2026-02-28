@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="background-color:azure" >
+    <form action="" style="text-align: center;">
+    <h1>University Registration Form</h1>
+    <p>Please fill the form given below.</p>
+    <hr>
+    <h2>Personal Details</h2>
+    <label for="fname">First Name</label>
+    <input type="text" name="firstname" id="fname" placeholder="e.g keshav">
+    <br>
+    <br>
+    <label for="lname">Last Name</label>
+    <input type="text" name="lastname" id="lname" placeholder="e.g pal">
+    <br>
+    <br>
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="user_dob" required>
+    <br>
+    <br>
+    <p>Gender:</p>
+    <input type="radio" name="gender" id="male" value="male" checked>
+    <label for="male">Male</label>
+    <input type="radio" name="gender" id="female" value="female" checked>
+    <label for="female">Female</label>
+    <input type="radio" name="gender" id="other" value="other" checked>
+    <label for="other">Other</label>
+
+    <br><br>
+    <label for="myfile">Choose a file:</label>
+    <input type="file" id="myfile" name="myfile">
+    <hr>
+
+    <h2>Contact Information</h2>
+    <label for="email">Email:</label>
+    <input type="email" name="email" id="email"><br>
+
+    <br>
+    <label for="phone">Phone Number:</label>
+    <input type="number" name="number" id="number"><br>
+
+    <br>
+    <label for="message">Mailing Address:</label><br>
+    <textarea id="message" name="message" rows="5" cols="40"></textarea>
+    <hr>
+    <h2>Academics Information</h2>
+     <label for="course">Choose Your Course:</label>
+  <select id="course" name="course">
+    <option value="option">--Choose a course--</option>
+    <option value="Btech">Btech</option>
+    <option value="BBA">BBA</option>
+    <option value="MBA">MBA</option>
+    </select>
+    <br>
+   <p>Extracurriculam Activities:</p>
+   <input type="checkbox" id="sport" name="sport" value="sport">
+   <label for="sport">Sport</label><br>
+   <input type="checkbox" id="ms" name="ms" value="ms">
+   <label for="ms">Music and Art</label><br>
+   <input type="checkbox" id="tc" name="tc" value="tc">
+   <label for="tc">Technology clubs</label><br>
+   <input type="checkbox" id="vol" name="vol" value="vol">
+   <label for="vol">Volunteer</label>
+
+   <hr>
+
+   <h2>Create Your Account</h2>
+   <label for="pw">Create Your password:</label>
+   <input type="password" name="password" id="pw">
+   <br><br>
+   <label for="sec-ques">Choose a Security Question:</label>
+   <select name="Security-question" id="sec-ques">
+    <option value="">--Select a question--</option>
+    <option value="pet">What is the name of your first pet?</option>
+    <option value="school">What was the name of your primary school?</option>
+    <option value="city">In which city were you born?</option>
+    <option value="friend">What is your best friend's name?</option>
+     </select>
+    <br><br>
+    <label for="answer">Security Answer:</label>
+    <input type="text" name="Security-answer" id="answer">
+    <br><br>
+    <input type="checkbox" name="checkbox" id="check">
+    <label for="check">I agree to all the term and conditions.</label>
+ 
+    <br>
+    <br>
+    <button type="submit">Register</button>
+    <button type="reset">Clear form</button>
+
+    </form>
+    </div>
+
+  
+   
+
+  
+
+
+</body>
+</html>
